@@ -1,0 +1,238 @@
+[
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_list_cartao.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_list_cartao.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_cancelamento.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_cancelamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_item_obs.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_item_obs.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_contas_pagas.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_contas_pagas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_produto_add.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_produto_add.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_conta.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_conta.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_produto.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_produto.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/app_bar_main.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/app_bar_main.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/alert_usuario_acesso.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/alert_usuario_acesso.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_modalidade.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_modalidade.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_pos_pix_pagamento.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_pos_pix_pagamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_operacional.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_operacional.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_pedido_corrente.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_pedido_corrente.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_imprimir_contas.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_imprimir_contas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_carrinho.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_carrinho.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_login.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_conf_grade_mais_vendidos.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_conf_grade_mais_vendidos.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_obs.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_obs.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_configuracao.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_configuracao.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_contas_pagas.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_contas_pagas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_transferencia.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_transferencia.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_configuracao_nfce.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_configuracao_nfce.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_caixa.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_caixa.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_painel_contas.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_painel_contas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_cancelamento.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_cancelamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_painel_conta.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_painel_conta.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_ambiente.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_ambiente.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_pos_pagamento.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_pos_pagamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_qr_code_ticket.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_qr_code_ticket.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_configucacoes_operacionais.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_configucacoes_operacionais.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_valor.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_valor.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_impressao.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_impressao.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_envio_pedidos.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_envio_pedidos.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_add_pedido.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_add_pedido.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_cartao_credito.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_cartao_credito.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_pagamento.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_pagamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_carrinho.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_carrinho.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_list_pix.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_list_pix.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_conta_bitmap.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_conta_bitmap.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_reimprimir.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_reimprimir.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_pedido_corrente.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_pedido_corrente.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_type_payment_util.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_type_payment_util.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_cliente_destinatario.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_cliente_destinatario.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_transferencia.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_transferencia.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_principal.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_principal.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_qrcode_ticket.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_qrcode_ticket.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_registro.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_registro.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_cancelamento.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_cancelamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_grade_produto.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_grade_produto.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_acompanhamemto_item.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_acompanhamemto_item.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_resumo_pagamento.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_resumo_pagamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_entrada.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_entrada.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_conf_mod_pos.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_conf_mod_pos.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_terminal.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_terminal.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/content_main.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/layout_grade_acompanhamemto.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_acompanhamemto.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/fragment_pedido_vendas.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_pedido_vendas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/nav_header_main.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-mergePositivoResources-3:/layout/activity_captura.xml",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_captura.xml"
+    }
+]

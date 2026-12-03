@@ -1,0 +1,690 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.st.anequimconta_positivo_std"
+4    android:versionCode="14"
+5    android:versionName="1.5.3" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="25"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+13-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:7:5-75
+13-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:7:22-72
+14    <uses-permission android:name="android.permission.NFC" />
+14-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:8:5-62
+14-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:8:22-59
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:9:5-77
+15-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:9:22-74
+16    <uses-permission android:name="br.com.android.payments.print.provider.READ_PERMISSION" />
+16-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:10:5-94
+16-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:10:22-91
+17
+18    <uses-feature
+18-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:12:5-14:35
+19        android:name="android.hardware.nfc"
+19-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:13:9-44
+20        android:required="true" />
+20-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:14:9-32
+21
+22    <uses-permission android:name="cielo.lio.permission.PRINTER" />
+22-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:10:5-68
+22-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:10:22-65
+23    <uses-permission android:name="cielo.lio.permission.ORDER_SERVICE" />
+23-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:11:5-74
+23-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:11:22-71
+24    <uses-permission android:name="cielo.smart.permission.PRINTER" />
+24-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:12:5-70
+24-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:12:22-67
+25    <uses-permission android:name="cielo.lio.mifare.permission.CONNECT" />
+25-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:13:5-75
+25-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:13:22-72
+26    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+26-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:16:5-82
+26-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:16:22-79
+27    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+27-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:17:5-80
+27-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:17:22-77
+28    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+28-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:18:5-81
+28-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:18:22-78
+29    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+29-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:19:5-21:53
+29-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:20:9-61
+30    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
+30-->[tysmartposlib_V2.00.96.R7534_20240418142205_release.aar] C:\Users\Marco\.gradle\caches\transforms-4\ec56875a242e6a7abf529f1ca668ed0b\transformed\jetified-tysmartposlib_V2.00.96.R7534_20240418142205_release\AndroidManifest.xml:11:5-84
+30-->[tysmartposlib_V2.00.96.R7534_20240418142205_release.aar] C:\Users\Marco\.gradle\caches\transforms-4\ec56875a242e6a7abf529f1ca668ed0b\transformed\jetified-tysmartposlib_V2.00.96.R7534_20240418142205_release\AndroidManifest.xml:11:22-81
+31
+32    <meta-data
+32-->[tysmartposlib_V2.00.96.R7534_20240418142205_release.aar] C:\Users\Marco\.gradle\caches\transforms-4\ec56875a242e6a7abf529f1ca668ed0b\transformed\jetified-tysmartposlib_V2.00.96.R7534_20240418142205_release\AndroidManifest.xml:14:5-16:30
+33        android:name="UMENG_CHANNEL"
+33-->[tysmartposlib_V2.00.96.R7534_20240418142205_release.aar] C:\Users\Marco\.gradle\caches\transforms-4\ec56875a242e6a7abf529f1ca668ed0b\transformed\jetified-tysmartposlib_V2.00.96.R7534_20240418142205_release\AndroidManifest.xml:15:9-37
+34        android:value="TY" />
+34-->[tysmartposlib_V2.00.96.R7534_20240418142205_release.aar] C:\Users\Marco\.gradle\caches\transforms-4\ec56875a242e6a7abf529f1ca668ed0b\transformed\jetified-tysmartposlib_V2.00.96.R7534_20240418142205_release\AndroidManifest.xml:16:9-27
+35
+36    <uses-permission android:name="android.permission.WAKE_LOCK" />
+36-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:23:5-68
+36-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:23:22-65
+37    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+37-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:25:5-81
+37-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:25:22-78
+38
+39    <permission
+39-->[androidx.core:core:1.13.0] C:\Users\Marco\.gradle\caches\transforms-4\d878c7ffa9afc2da8f8d477712cab20c\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+40        android:name="com.st.anequimconta_positivo_std.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+40-->[androidx.core:core:1.13.0] C:\Users\Marco\.gradle\caches\transforms-4\d878c7ffa9afc2da8f8d477712cab20c\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+41        android:protectionLevel="signature" />
+41-->[androidx.core:core:1.13.0] C:\Users\Marco\.gradle\caches\transforms-4\d878c7ffa9afc2da8f8d477712cab20c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+42
+43    <uses-permission android:name="com.st.anequimconta_positivo_std.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+43-->[androidx.core:core:1.13.0] C:\Users\Marco\.gradle\caches\transforms-4\d878c7ffa9afc2da8f8d477712cab20c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+43-->[androidx.core:core:1.13.0] C:\Users\Marco\.gradle\caches\transforms-4\d878c7ffa9afc2da8f8d477712cab20c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+44    <uses-permission android:name="android.permission.CAMERA" /> <!-- Don't require camera, as this requires a rear camera. This allows it to work on the Nexus 7 -->
+44-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+44-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:22:22-62
+45    <uses-feature
+45-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+46        android:name="android.hardware.camera"
+46-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:26:9-47
+47        android:required="false" />
+47-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:27:9-33
+48    <uses-feature
+48-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+49        android:name="android.hardware.camera.front"
+49-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+50        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+50-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+51    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+52    <uses-feature
+52-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+53        android:name="android.hardware.camera.autofocus"
+53-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+54        android:required="false" />
+54-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+55    <uses-feature
+55-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+56        android:name="android.hardware.camera.flash"
+56-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+57        android:required="false" />
+57-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+58    <uses-feature
+58-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+59        android:name="android.hardware.screen.landscape"
+59-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+60        android:required="false" />
+60-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+61    <uses-feature
+61-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+62        android:name="android.hardware.wifi"
+62-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+63        android:required="false" />
+63-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+64
+65    <application
+65-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:16:5-153:19
+66        android:allowBackup="true"
+66-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:17:9-35
+67        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+67-->[androidx.core:core:1.13.0] C:\Users\Marco\.gradle\caches\transforms-4\d878c7ffa9afc2da8f8d477712cab20c\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+68        android:dataExtractionRules="@xml/data_extraction_rules"
+68-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:18:9-65
+69        android:debuggable="true"
+70        android:extractNativeLibs="false"
+71        android:fullBackupContent="@xml/backup_rules"
+71-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:19:9-54
+72        android:icon="@mipmap/ic_logo_st2"
+72-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:20:9-43
+73        android:label="@string/app_name"
+73-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:21:9-41
+74        android:roundIcon="@mipmap/ic_logo_st2"
+74-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:22:9-48
+75        android:supportsRtl="true"
+75-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:23:9-35
+76        android:theme="@style/Theme.AnequimContaPOS.NoActionBar"
+76-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:24:9-65
+77        android:usesCleartextTraffic="true" >
+77-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:25:9-44
+78        <activity
+78-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:28:9-30:40
+79            android:name="com.st.anequimconta_positivo_std.activity.ActivityItemObs"
+79-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:29:13-85
+80            android:exported="false" />
+80-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:30:13-37
+81
+82        <receiver
+82-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:32:9-38:20
+83            android:name="com.st.anequimconta_positivo_std.impressao.l300.PrinterBroadcastReceiver"
+83-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:33:13-100
+84            android:exported="true" >
+84-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:34:13-36
+85            <intent-filter>
+85-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:35:13-37:29
+86                <action android:name="br.com.positivo.printer.onRealLength" />
+86-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:36:17-79
+86-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:36:25-76
+87            </intent-filter>
+88        </receiver>
+89
+90        <activity
+90-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:40:9-54:20
+91            android:name="com.st.anequimconta_positivo_std.activity.ActivityReimprimir"
+91-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:41:13-88
+92            android:exported="true"
+92-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:42:13-36
+93            android:launchMode="singleTop" >
+93-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:43:13-43
+94            <intent-filter>
+94-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:44:13-53:29
+95                <action android:name="android.intent.action.VIEW" />
+95-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:45:17-69
+95-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:45:25-66
+96
+97                <category android:name="android.intent.category.DEFAULT" />
+97-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:47:17-76
+97-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:47:27-73
+98                <category android:name="android.intent.category.BROWSABLE" />
+98-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:48:17-78
+98-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:48:27-75
+99
+100                <data
+100-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:50:17-52:68
+101                    android:host="reprint"
+101-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:51:21-43
+102                    android:scheme="@string/scheme_caixa_return" />
+102-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:52:21-65
+103            </intent-filter>
+104        </activity>
+105        <activity
+105-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:55:9-69:20
+106            android:name="com.st.anequimconta_positivo_std.activity.ActivityCancelamento"
+106-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:56:13-90
+107            android:exported="true"
+107-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:57:13-36
+108            android:launchMode="singleTop" >
+108-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:58:13-43
+109            <intent-filter>
+109-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:59:13-68:29
+110                <action android:name="android.intent.action.VIEW" />
+110-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:45:17-69
+110-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:45:25-66
+111
+112                <category android:name="android.intent.category.DEFAULT" />
+112-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:47:17-76
+112-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:47:27-73
+113                <category android:name="android.intent.category.BROWSABLE" />
+113-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:48:17-78
+113-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:48:27-75
+114
+115                <data
+115-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:50:17-52:68
+116                    android:host="cancel"
+116-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:51:21-43
+117                    android:scheme="@string/scheme_return_capture" />
+117-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:52:21-65
+118            </intent-filter>
+119        </activity>
+120        <activity
+120-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:71:9-84:20
+121            android:name="com.st.anequimconta_positivo_std.activity.ActivityCaptura"
+121-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:72:13-85
+122            android:exported="true"
+122-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:73:13-36
+123            android:launchMode="singleTop" >
+123-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:74:13-43
+124            <intent-filter>
+124-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:75:13-83:29
+125                <action android:name="android.intent.action.VIEW" />
+125-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:45:17-69
+125-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:45:25-66
+126
+127                <category android:name="android.intent.category.DEFAULT" />
+127-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:47:17-76
+127-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:47:27-73
+128
+129                <data
+129-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:50:17-52:68
+130                    android:host="@string/intent_host"
+130-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:51:21-43
+131                    android:scheme="@string/intent_scheme_same_activity" />
+131-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:52:21-65
+132            </intent-filter>
+133        </activity>
+134        <activity
+134-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:85:9-99:20
+135            android:name="com.st.anequimconta_positivo_std.activity.ActivityImpressao"
+135-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:86:13-87
+136            android:exported="true"
+136-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:87:13-36
+137            android:launchMode="singleTask" >
+137-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:88:13-44
+138            <intent-filter>
+138-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:89:13-98:29
+139                <action android:name="android.intent.action.VIEW" />
+139-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:45:17-69
+139-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:45:25-66
+140
+141                <category android:name="android.intent.category.DEFAULT" />
+141-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:47:17-76
+141-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:47:27-73
+142                <category android:name="android.intent.category.BROWSABLE" />
+142-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:48:17-78
+142-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:48:27-75
+143
+144                <data
+144-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:50:17-52:68
+145                    android:host="impressao"
+145-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:51:21-43
+146                    android:scheme="anequim_stand" />
+146-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:52:21-65
+147            </intent-filter>
+148        </activity>
+149        <activity
+149-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:100:9-102:40
+150            android:name="com.st.anequimconta_positivo_std.activity.ActivityConfigucacoesOperacionais"
+150-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:101:13-103
+151            android:exported="false" />
+151-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:102:13-37
+152        <activity
+152-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:103:9-105:40
+153            android:name="com.st.anequimconta_positivo_std.activity.ActivityConfiguracaoNfce"
+153-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:104:13-94
+154            android:exported="false" />
+154-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:105:13-37
+155        <activity
+155-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:106:9-108:40
+156            android:name="com.st.anequimconta_positivo_std.activity.ActivityQrCodeTicket"
+156-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:107:13-90
+157            android:exported="false" />
+157-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:108:13-37
+158        <activity
+158-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:109:9-111:40
+159            android:name="com.st.anequimconta_positivo_std.activity.ActivityImprimirContas"
+159-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:110:13-92
+160            android:exported="false" />
+160-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:111:13-37
+161        <activity
+161-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:112:9-114:40
+162            android:name="com.st.anequimconta_positivo_std.activity.ActivityPainelContas"
+162-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:113:13-90
+163            android:exported="false" />
+163-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:114:13-37
+164        <activity
+164-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:115:9-117:40
+165            android:name="com.st.anequimconta_positivo_std.activity.ActivityEnvioPedidos"
+165-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:116:13-90
+166            android:exported="false" />
+166-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:117:13-37
+167        <activity
+167-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:118:9-120:40
+168            android:name="com.st.anequimconta_positivo_std.activity.ActivityConfiguracao"
+168-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:119:13-90
+169            android:exported="false" />
+169-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:120:13-37
+170        <activity
+170-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:121:9-123:40
+171            android:name="com.st.anequimconta_positivo_std.activity.ActivityProdutoAdd"
+171-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:122:13-88
+172            android:exported="false" />
+172-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:123:13-37
+173        <activity
+173-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:124:9-126:40
+174            android:name="com.st.anequimconta_positivo_std.activity.ActivityTerminal"
+174-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:125:13-86
+175            android:exported="false" />
+175-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:126:13-37
+176        <activity
+176-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:127:9-129:40
+177            android:name="com.st.anequimconta_positivo_std.activity.ActivityLogin"
+177-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:128:13-83
+178            android:exported="false" />
+178-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:129:13-37
+179        <activity
+179-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:130:9-132:40
+180            android:name="com.st.anequimconta_positivo_std.activity.ActivityRegistro"
+180-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:131:13-86
+181            android:exported="false" />
+181-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:132:13-37
+182        <activity
+182-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:133:9-135:40
+183            android:name="com.st.anequimconta_positivo_std.activity.ActivityAddPedido"
+183-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:134:13-87
+184            android:exported="false" />
+184-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:135:13-37
+185        <activity
+185-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:136:9-139:72
+186            android:name="com.st.anequimconta_positivo_std.activity.ActivityPrincipal"
+186-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:137:13-87
+187            android:exported="false"
+187-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:138:13-37
+188            android:theme="@style/Theme.AnequimContaPOS.NoActionBar" />
+188-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:139:13-69
+189        <activity
+189-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:140:9-143:49
+190            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+190-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:141:13-74
+191            android:clearTaskOnLaunch="true"
+191-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+192            android:screenOrientation="fullSensor"
+192-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:142:13-51
+193            android:stateNotNeeded="true"
+193-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+194            android:theme="@style/zxing_CaptureTheme"
+194-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+195            android:windowSoftInputMode="stateAlwaysHidden" />
+195-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Marco\.gradle\caches\transforms-4\1f036071fa4a7922b6d7474c5187dfcf\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+196        <activity
+196-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:144:9-152:20
+197            android:name="com.st.anequimconta_positivo_std.activity.ActivityEntrada"
+197-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:145:13-85
+198            android:exported="true" >
+198-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:146:13-36
+199            <intent-filter>
+199-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:147:13-151:29
+200                <action android:name="android.intent.action.MAIN" />
+200-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:148:17-69
+200-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:148:25-66
+201
+202                <category android:name="android.intent.category.LAUNCHER" />
+202-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:150:17-77
+202-->C:\ST\ProjetoAnequimPlus\AppPayStore\conta\anequim-conta-paystore-standar\app\src\main\AndroidManifest.xml:150:27-74
+203            </intent-filter>
+204        </activity>
+205
+206        <meta-data
+206-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:27:9-29:41
+207            android:name="cs_integration_type"
+207-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:28:13-47
+208            android:value="sdk-2.7.2" />
+208-->[order-manager-2.7.2.aar] C:\Users\Marco\.gradle\caches\transforms-4\4b7c964d223a0aa268c09ebf6aeb6bdf\transformed\jetified-order-manager-2.7.2\AndroidManifest.xml:29:13-38
+209
+210        <provider
+210-->[com.datadoghq:dd-sdk-android-rum:2.16.0] C:\Users\Marco\.gradle\caches\transforms-4\ff91736997fb10444414d5d8c6c66748\transformed\jetified-dd-sdk-android-rum-2.16.0\AndroidManifest.xml:13:9-16:40
+211            android:name="com.datadog.android.rum.DdRumContentProvider"
+211-->[com.datadoghq:dd-sdk-android-rum:2.16.0] C:\Users\Marco\.gradle\caches\transforms-4\ff91736997fb10444414d5d8c6c66748\transformed\jetified-dd-sdk-android-rum-2.16.0\AndroidManifest.xml:14:13-72
+212            android:authorities="com.st.anequimconta_positivo_std.provider.datadog.rum"
+212-->[com.datadoghq:dd-sdk-android-rum:2.16.0] C:\Users\Marco\.gradle\caches\transforms-4\ff91736997fb10444414d5d8c6c66748\transformed\jetified-dd-sdk-android-rum-2.16.0\AndroidManifest.xml:15:13-72
+213            android:exported="false" />
+213-->[com.datadoghq:dd-sdk-android-rum:2.16.0] C:\Users\Marco\.gradle\caches\transforms-4\ff91736997fb10444414d5d8c6c66748\transformed\jetified-dd-sdk-android-rum-2.16.0\AndroidManifest.xml:16:13-37
+214        <provider
+214-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Marco\.gradle\caches\transforms-4\0ae2ee5aa06b2fe218571d86fa5d06ff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+215            android:name="androidx.startup.InitializationProvider"
+215-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Marco\.gradle\caches\transforms-4\0ae2ee5aa06b2fe218571d86fa5d06ff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+216            android:authorities="com.st.anequimconta_positivo_std.androidx-startup"
+216-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Marco\.gradle\caches\transforms-4\0ae2ee5aa06b2fe218571d86fa5d06ff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+217            android:exported="false" >
+217-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Marco\.gradle\caches\transforms-4\0ae2ee5aa06b2fe218571d86fa5d06ff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+218            <meta-data
+218-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Marco\.gradle\caches\transforms-4\0ae2ee5aa06b2fe218571d86fa5d06ff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+219                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+219-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Marco\.gradle\caches\transforms-4\0ae2ee5aa06b2fe218571d86fa5d06ff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+220                android:value="androidx.startup" />
+220-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Marco\.gradle\caches\transforms-4\0ae2ee5aa06b2fe218571d86fa5d06ff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+221            <meta-data
+221-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:34:13-36:52
+222                android:name="androidx.work.WorkManagerInitializer"
+222-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:35:17-68
+223                android:value="androidx.startup" />
+223-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:36:17-49
+224            <meta-data
+224-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Marco\.gradle\caches\transforms-4\743f908ca382584605f0ba793ec812df\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:29:13-31:52
+225                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+225-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Marco\.gradle\caches\transforms-4\743f908ca382584605f0ba793ec812df\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:30:17-78
+226                android:value="androidx.startup" />
+226-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Marco\.gradle\caches\transforms-4\743f908ca382584605f0ba793ec812df\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:31:17-49
+227            <meta-data
+227-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+228                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+228-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+229                android:value="androidx.startup" />
+229-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+230        </provider>
+231
+232        <service
+232-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:39:9-45:35
+233            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+233-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:40:13-88
+234            android:directBootAware="false"
+234-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:41:13-44
+235            android:enabled="@bool/enable_system_alarm_service_default"
+235-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:42:13-72
+236            android:exported="false" />
+236-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:43:13-37
+237        <service
+237-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:46:9-52:35
+238            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+238-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:47:13-84
+239            android:directBootAware="false"
+239-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:48:13-44
+240            android:enabled="@bool/enable_system_job_service_default"
+240-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:49:13-70
+241            android:exported="true"
+241-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:50:13-36
+242            android:permission="android.permission.BIND_JOB_SERVICE" />
+242-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:51:13-69
+243        <service
+243-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:53:9-59:35
+244            android:name="androidx.work.impl.foreground.SystemForegroundService"
+244-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:54:13-81
+245            android:directBootAware="false"
+245-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:55:13-44
+246            android:enabled="@bool/enable_system_foreground_service_default"
+246-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:56:13-77
+247            android:exported="false" />
+247-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:57:13-37
+248
+249        <receiver
+249-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:61:9-66:35
+250            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+250-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:62:13-88
+251            android:directBootAware="false"
+251-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:63:13-44
+252            android:enabled="true"
+252-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:64:13-35
+253            android:exported="false" />
+253-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:65:13-37
+254        <receiver
+254-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:67:9-77:20
+255            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+255-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:68:13-106
+256            android:directBootAware="false"
+256-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:69:13-44
+257            android:enabled="false"
+257-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:70:13-36
+258            android:exported="false" >
+258-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:71:13-37
+259            <intent-filter>
+259-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:73:13-76:29
+260                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+260-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:74:17-87
+260-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:74:25-84
+261                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+261-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:75:17-90
+261-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:75:25-87
+262            </intent-filter>
+263        </receiver>
+264        <receiver
+264-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:78:9-88:20
+265            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+265-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:79:13-104
+266            android:directBootAware="false"
+266-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:80:13-44
+267            android:enabled="false"
+267-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:81:13-36
+268            android:exported="false" >
+268-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:82:13-37
+269            <intent-filter>
+269-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:84:13-87:29
+270                <action android:name="android.intent.action.BATTERY_OKAY" />
+270-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:85:17-77
+270-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:85:25-74
+271                <action android:name="android.intent.action.BATTERY_LOW" />
+271-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:86:17-76
+271-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:86:25-73
+272            </intent-filter>
+273        </receiver>
+274        <receiver
+274-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:89:9-99:20
+275            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+275-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:90:13-104
+276            android:directBootAware="false"
+276-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:91:13-44
+277            android:enabled="false"
+277-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:92:13-36
+278            android:exported="false" >
+278-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:93:13-37
+279            <intent-filter>
+279-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:95:13-98:29
+280                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+280-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:96:17-83
+280-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:96:25-80
+281                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+281-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:97:17-82
+281-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:97:25-79
+282            </intent-filter>
+283        </receiver>
+284        <receiver
+284-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:100:9-109:20
+285            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+285-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:101:13-103
+286            android:directBootAware="false"
+286-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:102:13-44
+287            android:enabled="false"
+287-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:103:13-36
+288            android:exported="false" >
+288-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:104:13-37
+289            <intent-filter>
+289-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:106:13-108:29
+290                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+290-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:107:17-79
+290-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:107:25-76
+291            </intent-filter>
+292        </receiver>
+293        <receiver
+293-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:110:9-121:20
+294            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+294-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:111:13-88
+295            android:directBootAware="false"
+295-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:112:13-44
+296            android:enabled="false"
+296-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:113:13-36
+297            android:exported="false" >
+297-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:114:13-37
+298            <intent-filter>
+298-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:116:13-120:29
+299                <action android:name="android.intent.action.BOOT_COMPLETED" />
+299-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:117:17-79
+299-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:117:25-76
+300                <action android:name="android.intent.action.TIME_SET" />
+300-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:118:17-73
+300-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:118:25-70
+301                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+301-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:119:17-81
+301-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:119:25-78
+302            </intent-filter>
+303        </receiver>
+304        <receiver
+304-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:122:9-131:20
+305            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+305-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:123:13-99
+306            android:directBootAware="false"
+306-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:124:13-44
+307            android:enabled="@bool/enable_system_alarm_service_default"
+307-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:125:13-72
+308            android:exported="false" >
+308-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:126:13-37
+309            <intent-filter>
+309-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:128:13-130:29
+310                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+310-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:129:17-98
+310-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:129:25-95
+311            </intent-filter>
+312        </receiver>
+313        <receiver
+313-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:132:9-142:20
+314            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+314-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:133:13-78
+315            android:directBootAware="false"
+315-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:134:13-44
+316            android:enabled="true"
+316-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:135:13-35
+317            android:exported="true"
+317-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:136:13-36
+318            android:permission="android.permission.DUMP" >
+318-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:137:13-57
+319            <intent-filter>
+319-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:139:13-141:29
+320                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+320-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:140:17-88
+320-->[androidx.work:work-runtime:2.8.1] C:\Users\Marco\.gradle\caches\transforms-4\37d6e13ecde84bd6c5e608d9be1313e4\transformed\work-runtime-2.8.1\AndroidManifest.xml:140:25-85
+321            </intent-filter>
+322        </receiver>
+323
+324        <uses-library
+324-->[androidx.window:window:1.0.0] C:\Users\Marco\.gradle\caches\transforms-4\85de5c959a8d276bd0291b592eba565b\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+325            android:name="androidx.window.extensions"
+325-->[androidx.window:window:1.0.0] C:\Users\Marco\.gradle\caches\transforms-4\85de5c959a8d276bd0291b592eba565b\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+326            android:required="false" />
+326-->[androidx.window:window:1.0.0] C:\Users\Marco\.gradle\caches\transforms-4\85de5c959a8d276bd0291b592eba565b\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+327        <uses-library
+327-->[androidx.window:window:1.0.0] C:\Users\Marco\.gradle\caches\transforms-4\85de5c959a8d276bd0291b592eba565b\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+328            android:name="androidx.window.sidecar"
+328-->[androidx.window:window:1.0.0] C:\Users\Marco\.gradle\caches\transforms-4\85de5c959a8d276bd0291b592eba565b\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+329            android:required="false" />
+329-->[androidx.window:window:1.0.0] C:\Users\Marco\.gradle\caches\transforms-4\85de5c959a8d276bd0291b592eba565b\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+330
+331        <service
+331-->[androidx.room:room-runtime:2.5.0] C:\Users\Marco\.gradle\caches\transforms-4\f2094b2146945267029fae41d4ba19e9\transformed\room-runtime-2.5.0\AndroidManifest.xml:24:9-28:63
+332            android:name="androidx.room.MultiInstanceInvalidationService"
+332-->[androidx.room:room-runtime:2.5.0] C:\Users\Marco\.gradle\caches\transforms-4\f2094b2146945267029fae41d4ba19e9\transformed\room-runtime-2.5.0\AndroidManifest.xml:25:13-74
+333            android:directBootAware="true"
+333-->[androidx.room:room-runtime:2.5.0] C:\Users\Marco\.gradle\caches\transforms-4\f2094b2146945267029fae41d4ba19e9\transformed\room-runtime-2.5.0\AndroidManifest.xml:26:13-43
+334            android:exported="false" />
+334-->[androidx.room:room-runtime:2.5.0] C:\Users\Marco\.gradle\caches\transforms-4\f2094b2146945267029fae41d4ba19e9\transformed\room-runtime-2.5.0\AndroidManifest.xml:27:13-37
+335
+336        <receiver
+336-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+337            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+337-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+338            android:directBootAware="false"
+338-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+339            android:enabled="true"
+339-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+340            android:exported="true"
+340-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+341            android:permission="android.permission.DUMP" >
+341-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+342            <intent-filter>
+342-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+343                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+343-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+343-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+344            </intent-filter>
+345            <intent-filter>
+345-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+346                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+346-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+346-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+347            </intent-filter>
+348            <intent-filter>
+348-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+349                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+349-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+349-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+350            </intent-filter>
+351            <intent-filter>
+351-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+352                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+352-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+352-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Marco\.gradle\caches\transforms-4\878d54b8572915ae6644859bcfd19bcf\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+353            </intent-filter>
+354        </receiver>
+355    </application>
+356
+357</manifest>

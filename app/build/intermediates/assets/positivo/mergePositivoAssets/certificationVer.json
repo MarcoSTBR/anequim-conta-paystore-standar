@@ -1,0 +1,38 @@
+{
+    "PCI PTS": {
+        "Hardware": "V1.00",
+        "Firmware": "V1.00"
+    },
+    "Contact L1": {
+        "IFM Identification": "P30-IFM V1.00",
+        "Hardware": "P30-HW V1.00",
+        "Software": "P30-FW V1.00"
+    },
+    "Contactless L1": {
+        "PCD Identification": "P30-PCD V1.00",
+        "Hardware": "P30-HW V1.00",
+        "Software": "P30-FW V1.00",
+        "CheckSum": "7e468f0fc905d3fcdf79ee475b45a247"
+    },
+    "EMV Kernel": {
+        "EMV Kernel": "TYEmvKernel V2.01"
+    },
+    "Paywave Kernel": {
+        "Paywave Kernel": "TYPaywaveKernel V1.00"
+    },
+    "Paypass Kernel": {
+        "Application Selection Module": "TYSelection V1.00",
+        "Contactless Kernel": "TYPaypassKernel V1.00",
+        "Contactless Application": "TYPaypassApp V1.00",
+        "Operating System": "TYOS V1.00"
+    },
+    "AMEX": {
+        "Firmware Version": "TYExpresspayKernel V1.00"
+    },
+    "D-PAS DISCOVER": {
+        "Hardware Version": "P30 Hardware V1.00",
+        "Firmware Version": "P30 Firmware V1.00",
+        "ICS Reference Number": "ICS_WTII_P30_20210917",
+        "Kernel Version": "V1.00"
+    }
+}

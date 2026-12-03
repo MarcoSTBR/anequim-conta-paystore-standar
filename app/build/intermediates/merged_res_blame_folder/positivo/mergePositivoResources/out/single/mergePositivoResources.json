@@ -1,0 +1,738 @@
+[
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ir_direita.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ir_direita.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_contas.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_contas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_content_main.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_cartao.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_cartao.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_code_scanner_24.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_code_scanner_24.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_codbarras.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_codbarras.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_back_verde.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/back_verde.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_login.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_logo_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_logo_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_logo_st2_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_logo_st2_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_envio_pedidos.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_envio_pedidos.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_logo_st.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_logo_st.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_alert_usuario_acesso.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/alert_usuario_acesso.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_contas_pagas.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_contas_pagas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_grade_produto.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_grade_produto.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_logo_st2_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_logo_st2_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_item_obs.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_item_obs.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_carrinho.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_carrinho.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_logo_st.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_logo_st.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_sinal_menos.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_sinal_menos.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_menu_gallery.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_menu_gallery.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_logo_st_background.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_logo_st_background.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_valor.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_valor.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_list_cartao.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_list_cartao.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_carrinho.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_carrinho.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_logo_st2.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_logo_st2.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_logo_st_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_logo_st_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_logo_st2.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_logo_st2.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_logo.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_logo.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_pedido_vendas.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_pedido_vendas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_logo_st2_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_logo_st2_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_conta_bitmap.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_conta_bitmap.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-anydpi-v26_ic_logo_st_round.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-anydpi-v26/ic_logo_st_round.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_logo_st2_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_logo_st2_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_cifrao.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_cifrao.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_logo_st_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_logo_st_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_cancelamento.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_cancelamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/menu_main.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/menu/main.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_logo_st_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_logo_st_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_painel_conta.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_painel_conta.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_ambiente.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_ambiente.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_logo_st2_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_logo_st2_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_logo_st_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_logo_st_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_list_pix.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_list_pix.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_logo_st2_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_logo_st2_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_user.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_user.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_conta_print.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_conta_print.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_logo.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_logo.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_acompanhamemto.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_acompanhamemto.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_resumo_pagamento.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_resumo_pagamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_logo_st_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_logo_st_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_entrada.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_entrada.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_password.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_password.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-anydpi-v26_ic_logo_st2.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-anydpi-v26/ic_logo_st2.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_qr_code_ticket.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_qr_code_ticket.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_caixa.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_caixa.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_pedido_corrente.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_pedido_corrente.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_start.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_start.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_logo_st.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_logo_st.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_cartao_credito.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_cartao_credito.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ir_enviar.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ir_enviar.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_edit_customizado.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/edit_customizado.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_pix.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_pix.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_add_pedido.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_add_pedido.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_logo.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_logo.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_download.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_download.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_logo_st2_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_logo_st2_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_pagamento.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_pagamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_logo_st2.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_logo_st2.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_pos_pix_pagamento.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_pos_pix_pagamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_contas_pagas.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_contas_pagas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_contador.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/contador.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_pedido_corrente.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_pedido_corrente.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/xml_backup_rules.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_botao_customizado.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/botao_customizado.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_qrcode.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_qrcode.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_logo_st_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_logo_st_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-anydpi-v26_ic_logo_round.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-anydpi-v26/ic_logo_round.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_logo_background.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_logo_background.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_imprimir_contas.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_imprimir_contas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_side_nav_bar.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/side_nav_bar.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_registro.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_registro.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_text_customizado.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/text_customizado.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_captura.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_captura.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_modalidade.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_modalidade.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_cliente_destinatario.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_cliente_destinatario.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_logo_st_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_logo_st_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_logo_st_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_logo_st_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_menos_1.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_menos_1.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_logo_st.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_logo_st.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_pedido.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_pedido.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_conta.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_conta.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_mais.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_mais.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_configuracao_nfce.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_configuracao_nfce.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_logo_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_logo_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_venda.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_venda.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_conf_grade_mais_vendidos.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_conf_grade_mais_vendidos.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_tranferir.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_tranferir.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_play.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_logo_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_logo_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-anydpi-v26_ic_logo.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-anydpi-v26/ic_logo.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_impressao.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_impressao.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_produto.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_produto.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_teclado.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_teclado.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_logo_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_logo_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_mais_1.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_mais_1.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_logo_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_logo_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_logo_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_logo_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_conf_mod_pos.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_conf_mod_pos.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_lixeira.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_lixeira.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_configucacoes_operacionais.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_configucacoes_operacionais.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_transferencia.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_transferencia.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-anydpi-v26_ic_logo_st2_round.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-anydpi-v26/ic_logo_st2_round.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_logo_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_logo_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_back_space.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_back_space.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_logo_st2_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_logo_st2_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_logo.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_logo.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_menu_camera.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_menu_camera.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_operacional.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_operacional.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_logo_st_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_logo_st_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_edit.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_baseline_credit_card_24.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/baseline_credit_card_24.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_principal.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_principal.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_caixa.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_caixa.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_nav_header_main.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_obs.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_obs.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/navigation_mobile_navigation.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/navigation/mobile_navigation.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_pagamento.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_pagamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_ok.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_ok.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_logo_st2.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_logo_st2.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_pos_pagamento.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_pos_pagamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_logo_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_logo_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_cancelar.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_cancelar.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_menu_slideshow.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_menu_slideshow.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_sinal_mais.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_sinal_mais.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_logo_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_logo_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/menu_activity_main_drawer.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/menu/activity_main_drawer.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_transferencia.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_transferencia.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_autentic.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_autentic.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_contas_pagas.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_contas_pagas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_logo_st_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_logo_st_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_terminal.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_terminal.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_reimprimir.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_reimprimir.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_globo.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_globo.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_produto_add.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_produto_add.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_logo.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_logo.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-anydpi-v26_ic_logo_st.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-anydpi-v26/ic_logo_st.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_logo_st2_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_logo_st2_foreground.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_config.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_config.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_logo_st.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_logo_st.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_cancelamento.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_cancelamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_atualizar.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_atualizar.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_painel_contas.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_painel_contas.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_qrcode_ticket.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_qrcode_ticket.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_grade_customizado.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/grade_customizado.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_activity_configuracao.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/activity_configuracao.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_back_vermelho.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/back_vermelho.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-mdpi_ic_logo_st2.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-mdpi/ic_logo_st2.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-hdpi_ic_logo_st2_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-hdpi/ic_logo_st2_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_type_payment_util.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_type_payment_util.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_cancelamento.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_cancelamento.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_app_bar_main.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/app_bar_main.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_print.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_print.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_logo_st2_background.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_logo_st2_background.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_id_add.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/id_add.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/drawable_ic_notification.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_fragment_carrinho.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/fragment_carrinho.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/layout_layout_grade_acompanhamemto_item.xml.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/layout/layout_grade_acompanhamemto_item.xml"
+    },
+    {
+        "merged": "com.st.anequimconta_positivo_std.app-positivo-4:/mipmap-xxxhdpi_ic_logo_foreground.webp.flat",
+        "source": "com.st.anequimconta_positivo_std.app-main-5:/mipmap-xxxhdpi/ic_logo_foreground.webp"
+    }
+]
